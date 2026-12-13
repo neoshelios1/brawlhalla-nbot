@@ -1,0 +1,27 @@
+# v8.63 live auto attack model (tools/train_assist_live.py), 583 samples, AUC (out-of-match) 0.651
+bias;0.511482
+tP;-0.296396
+tP2;-0.070516
+afx;0.263215
+afx2;-0.015198
+ary;-0.042712
+buffer;-0.380437
+turn;-0.053386
+late;0.195479
+sim_const;-0.325819
+sim_phys;0.038752
+w_endlag;0.683831
+w_dodgeend;0.301503
+w_offstage;-0.359094
+w_counter;-0.775578
+w_follow;-0.208808
+w_stunned;-0.053943
+k_NLight;-0.393324
+k_SLight;-0.368523
+k_DLight;-0.191926
+k_NAir;0.187575
+k_SAir;0.186047
+k_DAir;0.074024
+k_Recovery;0.727984
+k_GroundPound;0.000000
+k_Sig;-0.221857

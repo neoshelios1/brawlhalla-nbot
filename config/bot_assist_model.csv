@@ -1,0 +1,27 @@
+# v8.60 auto attack hit probability (logistic). Produced with tools/train_assist_model.py.
+# data: 14004 candidates (the sim said it holds), 48 recording files; label: actual contact with the future in the recording
+bias;0.526751
+tP;-0.590316
+tP2;0.039097
+robust;0.610597
+me_air;-0.125091
+opp_ground;0.006505
+opp_attacking;0.738273
+opp_stunned;-0.553487
+opp_dodge_ready;0.004977
+opp_cpu;0.673990
+adx;-0.030528
+dy;0.000615
+arx;0.148892
+ary;0.005925
+opp_speed;0.195958
+me_speed;-0.160516
+k_NLight;0.326451
+k_SLight;0.235428
+k_DLight;-0.436788
+k_NAir;-0.050734
+k_SAir;-0.304638
+k_DAir;0.126454
+k_Recovery;0.068960
+k_GroundPound;0.034868
+k_Sig;0.000000

@@ -1,0 +1,29 @@
+# Root power -> Chosen variant power (powerTypes.csv MomentumVersion/GCVersion/ExhaustedVersion).
+# Produced with: research/hitbox_kare.py csv. The variant's hitbox rows are in bot_hitbox_frames.csv with root=variant.
+root;kind;variant;variant_name
+10;ExhaustedVersion;11;BaseAirUpHeavyExhaust
+46;ExhaustedVersion;47;SwordAirUpHeavyExhaust
+113;ExhaustedVersion;117;LanceAirUpHeavyExhaust
+121;ExhaustedVersion;125;HammerAirUpHeavyExhaust
+174;ExhaustedVersion;176;PistolAirUpHeavyExhaust
+237;ExhaustedVersion;238;SpearAirUpHeavyExhaust
+270;ExhaustedVersion;272;KatarAirUpHeavyExhaust
+305;ExhaustedVersion;306;AxeAirUpHeavyExhaust
+314;ExhaustedVersion;761;ChairAirUpHeavyExhausted
+343;ExhaustedVersion;347;BowAirUpHeavyExhaust
+394;ExhaustedVersion;395;FistsAirUpHeavyExhaust
+988;GCVersion;990;SpearSmashDownGCMonk
+1090;ExhaustedVersion;1091;OrbAirUpHeavyExhaust
+1109;GCVersion;2264;GreatswordNGCEnder
+1110;GCVersion;2265;GreatswordSGCEnder
+1111;GCVersion;2153;GreatswordDGCEnder
+1135;ExhaustedVersion;1138;CannonAirUpHeavyExhaust
+1178;ExhaustedVersion;1182;ScytheAirUpHeavyExhaust
+1567;GCVersion;1568;SpearSmashNeutralGCInuit
+2055;MomentumVersion;2056;ScytheSmashNeutralDashVampLord
+2213;ExhaustedVersion;2216;GreatswordAirUpHeavyExhaust
+2977;MomentumVersion;3069;PistolSmashNeutralDashAssassin
+3022;GCVersion;3028;HammerSmashSideGCSuper
+3240;GCVersion;3280;ScytheSmashSideGCLoki
+3518;ExhaustedVersion;3519;ChakramAirUpHeavyExhaust
+4137;ExhaustedVersion;4138;BootsAirUpHeavyExhaust

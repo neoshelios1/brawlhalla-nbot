@@ -1,0 +1,187 @@
+# Source: research/rehber/research_combos.md (web guides, 2026-12-06, source URLs and dates are there).
+# Generator: tools/guide_combos.py. The bot adds this to the combo ledger as a prior (fake attempts); its own measurement takes over.
+weapon;prev;next;kind;source;max_damage;condition
+Axe;DAir;DLight;true;5;-1;must hit the last DAir hitboxes
+Axe;DAir;SLight;true;1;-1;"hard"
+Axe;DLight;SLight;string;1;-1;n/a
+Axe;DSig;SLight;string;1;-1;NOT true list
+Axe;NLight;DLight;string;1;-1;n/a
+Axe;NLight;SLight;string;1;-1;n/a
+Axe;SLight;DAir;true;3;-1;n/a
+Axe;SLight;NAir;true;7;-1;TGG-OP works up to 110% (land SLight closer at higher %)
+Axe;SLight;SAir;true;5;-1;must be close / stacked, BC: late SLight hitboxes
+Axe;SLight;SLight;string;1;-1;n/a
+Boots;DAir;NLight;string;1;-1;n/a
+Boots;DAir;SLight;string;1;-1;n/a
+Boots;DLight;GroundPound;true;2;-1;n/a
+Boots;DLight;NAir;true;2;-1;n/a
+Boots;DLight;NLight;true;2;-1;n/a
+Boots;DLight;Recovery;true;2;-1;n/a
+Boots;DLight;SAir;true;3;-1;AI or non-AI (EW)
+Boots;DLight;SLight;true;2;-1;n/a
+Boots;NAir;Recovery;string;1;-1;n/a
+Boots;Recovery;NAir;string;1;-1;n/a
+Boots;SAir;NLight;true;1;-1;n/a
+Bow;DLight;DAir;true;2;-1;DLight must hit close (DJ), BC 6+ dex, DAir on stage
+Bow;DLight;GroundPound;true;2;-1;close (DJ), EW 6 dex
+Bow;DLight;NAir;true;4;-1;n/a
+Bow;DLight;NLight;true;5;-1;n/a
+Bow;DLight;Recovery;true;5;-1;n/a
+Bow;DLight;SAir;true;4;-1;BC 6+ dex, a 2018 Steam reply says it is hard at ≤5 dex
+Bow;SAir;SLight;true;2;-1;hit the later part of SAir
+Bow;SLight;DLight;string;3;-1;dodge read after SLight
+Cannon;DAir;DAir;string;1;-1;white health only
+Cannon;DAir;SLight;string;1;-1;white health only
+Cannon;DLight;DAir;true;5;-1;the standard punish, use until medium red
+Cannon;DLight;NAir;true;5;-1;kill from medium red
+Cannon;DLight;SAir;true;3;-1;n/a
+Cannon;NLight;SAir;string;1;-1;white health only
+Cannon;Recovery;SAir;string;1;-1;white health only
+Cannon;SAir;DAir;string;1;-1;white health only
+Cannon;SAir;Recovery;true;2;-1;yellow-orange (EW), TGG "in certain situations"
+Cannon;SAir;SLight;string;1;-1;n/a
+Cannon;SLight;DAir;string;1;-1;NOT true list
+Cannon;SLight;SAir;string;3;-1;"best string", kills at high %
+Chakram;DAir;NAir;true;1;-1;"difficult but true"
+Chakram;NAir;Recovery;string;1;-1;"final confirm"
+Chakram;NAir;SAir;true;1;-1;"difficult but true"
+Fists;DAir;NLight;true;3;60;TGG: at low %, BC 6+ dex
+Fists;DLight;DAir;true;7;-1;all %
+Fists;DLight;NLight;true;4;-1;all % (G21)
+Fists;DLight;SAir;true;4;-1;G21 yellow+ (50+), DJ: GC DLight → SAir at lower health
+Fists;DLight;SLight;true;7;-1;all % (G21), NW until late magenta
+Fists;NAir;DAir;true;3;-1;G21 0-120
+Fists;NAir;Recovery;true;3;-1;G21 0-100 (with a dash at 150)
+Fists;NAir;SAir;string;2;-1;0-140 (G21), NW: SAir after NAir has 1 dodge frame
+Fists;NLight;DAir;string;1;-1;dodge only (beats stand and jump)
+Fists;SLight;NAir;string;4;-1;0-160 (G21), NW until mid red
+Fists;SLight;Recovery;string;3;-1;3 dodge frames, kill
+Greatsword;DAir;NAir;true;3;-1;EW: yellow/orange
+Greatsword;DLight;DLight;true;3;-1;the "most reliable true combo"
+Greatsword;DLight;NLight;true;1;-1;after Patch 10.10
+Greatsword;DLight;SLight;string;1;-1;n/a
+Greatsword;NLight;DLight;string;1;-1;"unjumpable" (must be dodged)
+Greatsword;NLight;NLight;string;1;-1;"unjumpable" (must be dodged)
+Greatsword;NLight;SLight;string;1;-1;n/a
+Greatsword;SLight;DLight;true;5;-1;SLight must hit close / with the last hitbox
+Greatsword;SLight;NLight;string;1;-1;n/a
+Hammer;DLight;DAir;true;5;-1;all %
+Hammer;DLight;Recovery;true;4;-1;red health and up (DJ "from red", EW "only red hp"), NW: reverse DAir late orange to red, NAir mid red to magenta, SAir 
+Hammer;DLight;SAir;true;7;-1;NW: early yellow to late magenta (**not listed at white**), "strongest true combo"
+Hammer;DLight;SLight;true;7;60;low health only: DJ "lower health", EW "white hp", NW until early orange
+Hammer;NAir;Recovery;string;3;-1;BC: hit late NAir hitboxes (2+ dex) or 7+ dex
+Hammer;NLight;SLight;string;4;60;NW: true at white, string after (via cd/dash)
+Hammer;Recovery;DAir;true;4;-1;red health and up (DJ "from red", EW "only red hp"), NW: reverse DAir late orange to red, NAir mid red to magenta, SAir 
+Hammer;Recovery;NAir;true;4;-1;red health and up (DJ "from red", EW "only red hp"), NW: reverse DAir late orange to red, NAir mid red to magenta, SAir 
+Hammer;Recovery;SAir;true;4;-1;red health and up (DJ "from red", EW "only red hp"), NW: reverse DAir late orange to red, NAir mid red to magenta, SAir 
+Hammer;SAir;NLight;string;3;-1;6+ dex, NW: true at white, then string
+Hammer;SLight;DLight;string;1;-1;NOT true list
+Katar;DAir;DLight;string;1;-1;NOT true list
+Katar;DAir;NLight;string;1;-1;1-2 dodge frames, until late magenta
+Katar;DAir;SAir;string;1;-1;offstage gimp/kill
+Katar;DAir;SLight;string;3;-1;until early red
+Katar;DLight;DAir;string;3;-1;until early red
+Katar;DLight;GroundPound;string;1;-1;until magenta
+Katar;DLight;NAir;string;1;-1;n/a
+Katar;DLight;Recovery;true;1;60;NW: true at white, then string
+Katar;GroundPound;Recovery;true;1;-1;n/a
+Katar;NAir;DLight;true;2;60;DJ: low HP, BC NAir → DLight 5+ dex
+Katar;NAir;NLight;true;2;60;DJ: low HP, BC NAir → DLight 5+ dex
+Katar;NAir;SLight;true;3;-1;TGG-OP, DJ: at low HP and high dex
+Katar;NLight;DLight;string;3;-1;BC: 8+ dex, stacked. NW: string (can reverse DLight vs dodge-in)
+Katar;NLight;Recovery;string;2;-1;NW: string, Katars' key kill
+Katar;NLight;SLight;true;1;60;EW: around white
+Katar;SLight;DLight;true;8;-1;NW until early red, TGG-OP needs ≥5 dex, 1-frame input
+Katar;SLight;NLight;true;6;-1;n/a
+Orb;DAir;DLight;string;1;-1;n/a
+Orb;DAir;NAir;string;1;-1;n/a
+Orb;DAir;SAir;string;1;-1;n/a
+Orb;DLight;NAir;true;7;-1;WO: staple, needs a jump if the opponent is hit high, NW until late orange
+Orb;DLight;SAir;true;4;-1;DJ/EW: orange HP
+Orb;DLight;SLight;string;1;-1;n/a
+Orb;NAir;SAir;string;1;-1;n/a
+Orb;NAir;SLight;string;1;-1;n/a
+Orb;NLight;SLight;string;2;-1;WO: string, true only if the opponent dodges **in**
+Orb;SAir;NLight;true;2;-1;WO: ~0-20 damage only
+Orb;SAir;SLight;string;1;-1;n/a
+Orb;SLight;DAir;string;1;-1;TGG "standard punish" with many extensions
+Orb;SLight;DLight;true;6;60;WO: main low-damage combo, starts juggles, DJ "white health"
+Orb;SLight;SAir;true;7;-1;WO: mid to high damage, can kill, NW until late magenta
+Pistol;DLight;DAir;true;4;-1;n/a
+Pistol;DLight;NAir;true;3;-1;n/a
+Pistol;DLight;NLight;true;3;-1;n/a
+Pistol;DLight;Recovery;true;5;-1;TGG: true at **higher %** (more damage than SAir)
+Pistol;DLight;SAir;true;6;-1;all %, "bread and butter"
+Pistol;DLight;SLight;true;6;-1;EW: "works on full hp"
+Pistol;NAir;NAir;string;3;-1;BC: late NAir active frames
+Pistol;NAir;Recovery;string;3;-1;BC: late NAir active frames
+Pistol;SAir;DLight;true;3;-1;early % only, not at later % because of SAir
+Pistol;SAir;NAir;string;3;-1;n/a
+Pistol;SAir;NLight;string;3;-1;n/a
+Pistol;SAir;Recovery;string;3;-1;n/a
+Pistol;SLight;NAir;true;1;-1;n/a
+Pistol;SLight;SAir;string;3;-1;only true off the very end of the SLight hitbox
+RocketLance;DAir;DLight;true;5;60;NW: true until yellow, then string, EW: DAir + DLight around white
+RocketLance;DAir;NLight;true;5;60;NW: true until yellow, then string, EW: DAir + DLight around white
+RocketLance;DAir;SAir;string;1;-1;consistent kill, offstage DAir → SAir chains catch jump/up-dodge
+RocketLance;DAir;SLight;true;5;60;NW: true until yellow, then string, EW: DAir + DLight around white
+RocketLance;DLight;DAir;string;1;-1;catches jumps
+RocketLance;DLight;NLight;string;3;-1;BC 9+ dex, NW DLight → NLight is a string
+RocketLance;DLight;SLight;string;3;-1;BC 9+ dex, NW DLight → NLight is a string
+RocketLance;NAir;DAir;string;2;-1;NW: Rec until early red, NAir until early red, SAir mid yellow to early red, DAir until mid red
+RocketLance;NAir;NAir;string;2;-1;NW: Rec until early red, NAir until early red, SAir mid yellow to early red, DAir until mid red
+RocketLance;NAir;Recovery;string;2;-1;NW: Rec until early red, NAir until early red, SAir mid yellow to early red, DAir until mid red
+RocketLance;NAir;SAir;string;2;-1;NW: Rec until early red, NAir until early red, SAir mid yellow to early red, DAir until mid red
+RocketLance;SAir;DLight;true;1;-1;n/a
+RocketLance;SLight;DAir;true;7;-1;NW until early red, TGG "only true the first time" when looped
+RocketLance;SLight;NAir;true;7;-1;DJ "lower %", NW until late magenta
+RocketLance;SLight;Recovery;string;2;-1;n/a
+RocketLance;SLight;SAir;string;2;-1;1 dodge frame ("semi-true"), late yellow to late magenta
+Scythe;DAir;NAir;string;1;-1;n/a
+Scythe;DAir;SAir;string;1;-1;n/a
+Scythe;GroundPound;DAir;string;1;-1;n/a
+Scythe;NAir;DLight;string;1;-1;n/a
+Scythe;NAir;Recovery;string;1;-1;n/a
+Scythe;NAir;SAir;string;1;-1;n/a
+Scythe;NLight;NAir;string;2;-1;the main launcher
+Scythe;NLight;Recovery;string;1;-1;n/a
+Scythe;NLight;SAir;string;1;-1;n/a
+Scythe;SAir;NAir;string;1;-1;n/a
+Scythe;SLight;DAir;string;1;-1;n/a
+Scythe;SLight;DLight;true;1;-1;at 0 damage, both active-input versions
+Scythe;SLight;NLight;string;2;-1;opener, then react
+Scythe;SLight;SAir;string;2;-1;n/a
+Spear;DLight;NAir;string;5;-1;DJ lists as general, not true
+Spear;DLight;Recovery;true;5;-1;all %
+Spear;DLight;SAir;true;5;-1;all %
+Spear;NAir;SAir;string;1;-1;the side of NAir must hit
+Spear;NLight;NLight;string;1;-1;catches wake-ups
+Spear;SAir;NLight;true;4;-1;6+ dex
+Spear;SLight;DLight;string;2;-1;"bread and butter", SLight → DLight is a read
+Sword;DAir;Recovery;true;4;-1;NW: early orange to late red
+Sword;DAir;SAir;true;3;-1;DAir bounces opponent off the floor, NW: until early orange
+Sword;DLight;DAir;true;6;-1;all %, the main follow-up per TGG
+Sword;DLight;GroundPound;true;4;-1;NW: almost always kills from the ledge at high damage
+Sword;DLight;NAir;true;5;-1;all %
+Sword;DLight;Recovery;true;8;-1;all %, TGG-OP: kills ~160% mid-stage
+Sword;DLight;SAir;true;7;-1;all %, NW: reliable until late magenta
+Sword;NLight;SLight;string;1;-1;3 dodge frames, until late orange
+Sword;SLight;DLight;string;1;-1;needs the opener to connect
+Sword;SLight;NLight;string;4;-1;BC: 9+ dex only. NW: string with fast 2 dodge frames, until late orange
+Sword;SLight;SAir;string;2;-1;catches jumps
+Unarmed;DAir;GroundPound;string;1;-1;n/a
+Unarmed;DLight;DAir;true;2;-1;n/a
+Unarmed;DLight;GroundPound;true;4;-1;n/a
+Unarmed;DLight;NAir;true;4;-1;n/a
+Unarmed;DLight;Recovery;true;4;-1;n/a
+Unarmed;DLight;SAir;true;4;-1;n/a
+Unarmed;NAir;Recovery;string;1;-1;n/a
+Unarmed;NAir;SAir;string;1;-1;n/a
+Unarmed;NLight;NAir;string;1;-1;n/a
+Unarmed;NLight;SAir;string;1;-1;n/a
+Unarmed;NLight;SLight;string;1;-1;up to 80%
+Unarmed;Recovery;NAir;string;1;-1;n/a
+Unarmed;SAir;NAir;string;1;-1;n/a
+Unarmed;SLight;DLight;string;1;-1;up to 80%
+Unarmed;SLight;NLight;string;2;-1;n/a
+Unarmed;SLight;SSig;string;2;-1;n/a
